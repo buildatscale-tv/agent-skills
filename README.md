@@ -22,7 +22,7 @@ Create, manage, and tear down [Namespace](https://namespace.so/?ref=buildatscale
 
 ### [/nano-banana](skills/nano-banana/)
 
-Generate images with Google's Gemini image models (Nano Banana Flash/Pro/2, up to 4K) from any AI agent — hero images, illustrations, icons, backgrounds, or standalone artwork. Supports aspect ratios, reference images for style guidance, and resolution control.
+Generate and edit images with Google's Nano Banana models (Nano Banana 3, 2.1, 2, 2 Lite, Pro, and legacy) from any AI agent — hero images, illustrations, icons, backgrounds, or standalone artwork. Supports aspect ratios, reference images, resolution up to 8K, transparent PNGs, mask edits, upscaling, layered SVG, and a layer split/edit workflow.
 
 
 ### [/promo-video](skills/promo-video/)
